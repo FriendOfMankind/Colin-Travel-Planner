@@ -1,5 +1,6 @@
 <title>Oregon, August 1–12</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="An invite page for a friends trip around Oregon in August: the coast, hot springs, Bend and the Columbia Gorge, with a day picker that adds up costs for the days you join, where everyone sleeps and how to come. Reads like an itinerary handout or trip brochure.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -225,7 +226,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
       <span class="when">Sun Aug 1 · land at PDX</span>
       <h3>Straight to the ocean</h3>
       <ul><li>Airport pickup, then west to <b>Newport</b> on the central coast (about 2 h 20 m).</li></ul>
-      <span class="stay">Sleep: <b>Newport</b> (motel not picked yet)</span>
+      <span class="stay">Sleep: <b>Rodeway Inn, Newport</b> (picked, not booked)</span>
     </div>
 
     <div class="day">
@@ -236,7 +237,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
         <li><b>Depoe Bay</b>, where about 200 gray whales feed close to shore all summer.</li>
         <li><b>Thor's Well</b> on the incoming tide: a hole in the rock that the ocean pours into and sprays out of.</li>
       </ul>
-      <span class="stay">Sleep: <b>Florence or Yachats</b> (not picked yet)</span>
+      <span class="stay">Sleep: <b>The Dublin House Motel, Yachats</b> (picked, not booked)</span>
     </div>
 
     <div class="day">
@@ -334,8 +335,8 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
     <table>
       <thead><tr><th>Nights</th><th>Where</th><th>Room, per night</th></tr></thead>
       <tbody>
-        <tr><td>Aug 1</td><td>A motel in Newport</td><td class="num">not picked</td></tr>
-        <tr><td>Aug 2</td><td>A motel in Florence or Yachats</td><td class="num">not picked</td></tr>
+        <tr><td>Aug 1</td><td>Rodeway Inn, Newport, 2 queens</td><td class="num">$173</td></tr>
+        <tr><td>Aug 2</td><td>The Dublin House Motel, Yachats, 2 queens</td><td class="num">$187</td></tr>
         <tr><td>Aug 3–4</td><td><b>Belknap Hot Springs Lodge</b>. Only 18 rooms, and its upper pool is for guests only. Book this first.</td><td class="num">$140–215 + 12% tax</td></tr>
         <tr><td>Aug 5–7</td><td><b>Holiday Motel, Bend</b>. Cheap and dated, thin walls. Double Queen room.</td><td class="num">~$128–160</td></tr>
         <tr><td>Aug 8–11</td><td><b>Sunset Motel, Hood River</b>. Redone, rated ~8.8/10. 2-queen room.</td><td class="num">~$164–226</td></tr>
@@ -417,7 +418,7 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
 </section>
 
 <footer>
-  <span>Updated November 16, 2026. Prices come from 2026 listings and will change by 2027. Drive times aren't routed yet unless a time is given.</span>
+  <span>Updated December 16, 2026: the two coast motels are picked (live quotes with tax, November 16; free cancellation, not booked). November 16, 2026. Prices come from 2026 listings and will change by 2027. Drive times aren't routed yet unless a time is given.</span>
   <span>Questions go to Colin.</span>
 </footer>
 
@@ -427,8 +428,8 @@ footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line)
 (function () {
   // base: where you sleep that night. Room prices are per room per night (Belknap includes 12.07% tax).
   var BASES = {
-    newport:  { name: "a Newport motel", lo: null, hi: null, toPdx: "about 2 h 20 m" },
-    florence: { name: "a Florence or Yachats motel", lo: null, hi: null, toPdx: "about 3 h" },
+    newport:  { name: "Rodeway Inn, Newport", lo: 173, hi: 173, toPdx: "about 2 h 20 m" },
+    florence: { name: "The Dublin House Motel, Yachats", lo: 187, hi: 187, toPdx: "about 3 h" },
     belknap:  { name: "Belknap Hot Springs Lodge", lo: 157, hi: 241, toPdx: "3+ h (not routed)" },
     bend:     { name: "Holiday Motel, Bend", lo: 128, hi: 160, toPdx: "3+ h (not routed)" },
     hood:     { name: "Sunset Motel, Hood River", lo: 164, hi: 226, toPdx: "about 1 h (not routed)" }

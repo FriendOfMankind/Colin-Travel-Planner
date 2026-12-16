@@ -455,3 +455,8 @@ From the weak-points review *(Colin, 2026-11-17)*:
 - **The car:** damage gets assessed and repaired on the road as needed; no plan B vehicle.
 - **The cooler:** not essential; Colin can go many days without iced food (`me/food.md`). The 6-day Cody → Missoula gap without ice is fine. The packing line changed from "block ice at every resupply".
 - **Beds picked:** Day 19 **Wallace RV Park** (tent sites, showers; ridethehiawatha.com area camping page, read 2026-11-17), with free primitive sites on Rainy Creek Road as the fallback. Day 32 **Hilgard Junction State Park** (18 first-come sites; stateparks.oregon.gov, snippet). Was: "TBD, or the car". Neither is pinned.
+
+## 2026-12-16 · Booking session prepared for the Oregon week
+
+- **Status** *(Colin, 2026-12-16)*: nothing booked; he's getting the Oregon friends together to book. `booking-session.md` holds the run sheet: dates and groups first (still unasked), then Belknap, the White Salmon raft, the Deschutes, the motels.
+- **The friends' page** names the two coast motels picked on 2026-11-16 (Rodeway Inn Newport $173, The Dublin House Motel $187, with tax); it said "not picked". Still a draft, never sent.
