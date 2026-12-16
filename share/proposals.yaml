@@ -61,8 +61,7 @@
   trip: dingle-marseille-2027
   for: Finn (brother), Stick (cousin), Jake (maybe), and the parents
   status: in  # Finn and Stick picked this version (2026-11-10); Jake not coming for now (2026-11-17)
-  asOf: 2026-11-14
-  checked: 2026-11-14  # the consistency pass (car question, Skellig on sale) doesn't change the page: it already shows the $786 car and flags the missing insurance
+  asOf: 2026-12-16  # flights booked, Jake's lines out, the May 14 Dingle drop, Skellig €140–170 and its refund rule
 
 - id: athens-may-2027
   title: Athens, May 13–20
@@ -83,8 +82,8 @@
   trip: northern-rockies-2027
   wishlist: august-friends-2027
   for: the Oregon friends, two ways (riders in Colin's car for the whole loop, ~2; their own rental car and their own dates, ~3)
-  status: draft  # not sent yet (Colin, 2026-11-01)
-  asOf: 2026-11-16  # ride-home add-on: I-90 home past Devils Tower and the Badlands, camping; the hikes already matched the plan
+  status: draft  # not sent yet (Colin, 2026-11-01; still unsent 2026-12-16)
+  asOf: 2026-12-16  # the two coast motels named and priced. Was 2026-11-16: ride-home add-on: I-90 home past Devils Tower and the Badlands, camping; the hikes already matched the plan
   note: Rebuilt 2026-11-04 for the coast-first loop and two groups, with a day picker for group A (was "Oregon, August 1–10", one group of 4). Added the ride-home add-on for group B on 2026-11-08.
 
 - id: newfoundland-2027
@@ -95,8 +94,7 @@
   trip: newfoundland-2027
   for: the 3 friends, Gander in, St. John's out
   status: in
-  asOf: 2026-11-08
-  checked: 2026-11-14  # the 2026-11-09 change was map stand-ins only; no bed decided, page still holds
+  asOf: 2026-12-16  # hotels at the picked 4-person units, ~$430 each (was two to a room, ~$500–750)
   note: All three confirmed 2026-10-10 (trips/newfoundland-2027/trip.md). Added the come-early (Gros Morne) and ride-home add-ons on 2026-11-08.
 
 - id: ride-along-2027
@@ -120,6 +118,7 @@
   for: Ethan and Finn (Colin's brother), Glacier only, FCA in Jul 25 (after a wedding Jul 24) and out Jul 30
   status: in  # "they're good with just glacier"; page sent 2026-11-08 (Colin)
   asOf: 2026-11-14  # gas ~$15 → ~$18 at the V6's ~22 mpg; sunset ~9:30 → ~9:20 PM (standard sun times)
+  checked: 2026-12-16  # the 2026-12-16 log entry is the Oregon booking prep; nothing on this page moved
   note: Glacier only, with an all-in cost estimate (~$900–1,100 each), two outbound flight options, a packing checklist and fishing (Ethan brings the rod), book by Jan 10.
 
 - id: adirondacks-winter
@@ -161,5 +160,5 @@
   wishlist: colorado-winter-2027
   for: the parents and Finn, covering the early days (Dec 21–24) and the family week's Nordic plan
   note: Rebuilt 2026-11-09 for the early arrival (was an after-Dec-30 stay, by car and then by bus, 2026-11-08). Dates not confirmed yet.
-  status: draft  # not sent yet (Colin, 2026-11-08)
+  status: parked  # never sent; the early days it pitches were dropped (Colin, 2026-11-21: "25-30 that's it"; again 2026-12-16)
   asOf: 2026-11-09

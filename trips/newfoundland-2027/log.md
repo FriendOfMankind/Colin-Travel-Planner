@@ -519,3 +519,9 @@ No decisions, just copies that hadn't caught up:
 
 - **~US$3,500–4,350, Colin's share** (was ~US$3,100 core, 2026-10-04). What changed: the friends' hotel week at the picked quotes (÷ 4), the Albany and Port aux Basques motels, the Sienna's ~21 mpg instead of the Legacy's 25, the friends taking 3/4 of that week's gas, C$1 = US$0.70 (XE, 2026-11-18; was an assumed 0.72). Breakdown in `trip.md` Notes, "Budget" *(Claude, 2026-11-18, Colin asked)*.
 - ⚠️ The friends' page (share/proposals/newfoundland-2027.html) still prices hotels at two per room, ~$500–750 each for 8 nights; the picked units for 4 come to ~C$690 (~US$480) each for 4-way split. Not changed here.
+
+## 2026-12-16 · Booking session prepared; the friends' page re-priced
+
+- **Status** *(Colin, 2026-12-16)*: nothing booked yet. He'll book with the friends while they're home for the holidays; `booking-session.md` holds the run sheet.
+- **The friends' page** priced hotels at two to a room (~$500–750 each, the ⚠️ in the 2026-11-18 entry). It now carries the picked units for all four: ~C$616 (~US$430) each for 8 nights, total ~$1,900–2,250 (was ~$2,000–2,500).
+- **Blackwoods' window opened Dec 1** and isn't booked; what's left for May 27 isn't known (recreation.gov is out of reach here).

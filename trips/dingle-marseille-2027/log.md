@@ -327,3 +327,9 @@ Found by the gardener's test run, confirmed by its verifier; no decisions change
 ## 2026-11-19 · Decided: sit-and-stare time, picked on the fly
 
 - **Three on-the-day options added, not fixed changes** *(Colin, 2026-11-19: "we might have to decide on the fly, weather could be a big factor")*: Day 8 Loop Head before golf (if under ~4 h of driving) or Colin alone near Lahinch; Day 10 Doolin Cave out for the Fanore/Black Head coast, Dysert O'Dea kept if open; Day 12 Omey only if the tide suits, else Diamond Hill and Killary. Already open: the Day 4 afternoon (Eask Tower) and Brandon Point evenings from the house. The Inis Mór overnight was not taken.
+
+## 2026-12-16 · Booking session prepared; the Skellig terms read
+
+- **Status** *(Colin, 2026-12-16)*: still only the flights are booked; nothing else. A booking session with Finn and Stick is coming, so `booking-session.md` holds its run sheet (order, what to bring, what to decide at the table).
+- **Skellig:** Skellig Michael Cruises refunds a landing only if cancelled more than 14 days out (booking fee never), and departures can shift 7:30–13:00; skelligislands.com, "not on sale yet" in November, now sells 2027 landings. The booking row and checklist say so; details in `research-log.md`. Nothing decided.
+- **The friends' page** (`share/proposals/ireland-only-may-2027.html`) caught up with November: flights booked, three of us (Jake's lines gone), the May 14 ask is a Dingle drop, not the airport, the Skellig range €140–170, and the refund rule.

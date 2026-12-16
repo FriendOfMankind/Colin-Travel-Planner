@@ -1,0 +1,34 @@
+# Booking session: Newfoundland
+
+*Run sheet for one sitting with Colin and the three friends (June 10–19), plus Colin's own solo bookings, which can ride along in the same sitting. Written 2026-12-16 (Claude, Colin asked). Prices, terms and links live in the `booking:` rows of `trip.md`, not here: read them there at the table.*
+
+**To start, paste:** `Booking session: Newfoundland. Read trips/newfoundland-2027/booking-session.md and run it with me.`
+
+## Not recorded, ask first
+
+- The three friends' names, and whether anyone has already booked a flight.
+- Passport expiry for all four (Colin's isn't recorded either). Canada needs one.
+- Whether anyone wants an add-on: **come early** (Deer Lake Jun 5, Gros Morne camping) or **ride home** (Jun 19–24). Their page says tell Colin by Jan 31. A yes changes the Argentia cabin, Gros Morne's tent count (per-site limit not checked) and the Days 28–29 beds.
+
+## The friends' part
+
+1. **Flights, each person books their own:** Cleveland → Toronto the evening of Jun 9, Toronto → Gander the morning of Jun 10 (about one nonstop a day, so everyone on the same one), St. John's → Cleveland Jun 19. Plus a Toronto airport hotel on Jun 9, their pick. Send Colin the Gander landing time; Day 16 hangs on it.
+2. **Beds, one booking each for all four, split four ways** *(picked, Colin, 2026-11-16)*. Book in this order:
+   1. **Trinity Suites, Jun 12–14.** Only one unit was left in November.
+   2. **Escape by the Sea, Fogo, Jun 10.** Booked direct, not on Booking.com; its cancellation policy was never seen, so ask before paying. The Fogo ferry can't be reserved.
+   3. **North 99 Motel, Twillingate, Jun 11.** Confirm the room actually sleeps 4 adults before booking.
+   4. **Monastery Hotel, St. John's, Jun 15–18.**
+3. **Boats** (Twillingate icebergs, Witless Bay): not today. The page says a few weeks ahead, once the iceberg season shows itself.
+4. **Money:** who fronts each booking and how the four settle up. The page now says ~$430 each for the hotels (fixed 2026-12-16; it said ~$500–750 at two to a room).
+
+## Colin's solo bookings (same sitting or after)
+
+- **Blackwoods, Acadia, May 27.** Its window opened Dec 1 (the briefing computes it). Check what's left on recreation.gov; this session can't read recreation.gov.
+- **Marine Atlantic, both crossings:** North Sydney → Port aux Basques May 30, and Argentia → North Sydney Jun 21 with the cabin decision. Bookable now, changes free outside 48 h. Cabins "book out months ahead"; size it after the ride-home answer.
+- **Days Inn Albany (May 26)** and **Hotel Port Aux Basques (May 30)**: picked, free cancellation.
+- **Calls, not clicks:** St. Barbe RV Park (fee and booking method unknown) and Argentia Sunset RV Park (tents? the open question).
+- **Not yet open:** Parks Canada (Fundy, Chéticamp, Gros Morne: late Jan or Feb), ParksNL (mid-April), the Belle Isle ferry (reportedly April). The briefing will say when.
+
+## After each booking
+
+Receipt → Drive, **Travel receipts / newfoundland-2027** (never in the repo). Mark the row `booked: true` with `paid:` and `cancelBy:` exactly as printed, a dated line in `log.md`, tick the checklist and the Lodging table's Status. At the end: `npm test && node tools/index.mjs`, rebuild the site, and update `share/proposals/newfoundland-2027.html` if the friends' week moved.
