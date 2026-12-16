@@ -4,6 +4,17 @@
 
 **To start, paste:** `Booking session: Ireland. Read trips/dingle-marseille-2027/booking-session.md and run it with me.`
 
+## Before anyone pays *(Colin, 2026-12-16)*
+
+**The sitting rule:** book everything that's open in this one sitting. Scarce first, free-cancellation next, and anything that can't be undone only once everyone has committed. A friend booking their own flight at the table is their commitment.
+
+**Collect from everyone:** name exactly as on the passport, date of birth, passport expiry (Colin's isn't recorded either), phone with country code, email, and the card they'll pay with.
+
+**Agree out loud:**
+- Who fronts each booking, one app to settle up (e.g. Splitwise), and a pay-back date.
+- **The dropout rule:** whoever bails after booking pays their share of whatever doesn't refund.
+- **Colin, for the car:** a *credit* card in his own name for Europcar's deposit hold, and his licence. That Irish desks often refuse debit cards for the hold is Claude's recall, not checked.
+
 ## What's done
 
 - Flights, CLE ⇄ DUB for 3: **booked by the parents** *(Colin, 2026-11-17)*. The receipt isn't in Drive yet, so the exact flights and price aren't confirmed: ask for it first (it fixes the times everything else hangs on).
