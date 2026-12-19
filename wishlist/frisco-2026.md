@@ -16,7 +16,7 @@ country: USA
 coords: [ 39.57, -106.1 ]
 budget: n/a
 tags: [ family, fixed, winter, nordic ski, snowshoe ]
-updated: 2026-11-21
+updated: 2026-12-19
 source: Trees@008d775 data/trips.js (from the Sept 3 2026 bucket list; ✅ verified Sept 2026, 📋 verified earlier in 2026, ⚠️ unverified lead)
 ---
 
@@ -30,15 +30,13 @@ source: Trees@008d775 data/trips.js (from the Sept 3 2026 bucket list; ✅ verif
 
 ✅ **Dates confirmed: Dec 25–30, 2026** *(stated 2026-09-30; was: "Dec 25 for maybe 5 nights", a placeholder)*.
 
-Summit County in late December is a family condo at 9,100 ft. **It's turning into a few winter days out** *(handoff from another chat, 2026-10-30)*: beginner Nordic skiing, a point-to-point glide with a drop-off and pickup, and a snowshoe into Mayflower Gulch. Still not a trip page; the shortlist is in the research notes. (was: "Not a hiking trip and not planned here")
+Summit County in late December is a family condo at 9,100 ft. **Family time, no ski days; plans made on the fly there** *(Colin, 2026-12-19: "Frisco is just family time, no ski days, dont worry about that ill plan it on the fly, ill ask u questions about it once i get there")*. Was: a few winter days out, beginner Nordic, the rec-path glide and Mayflower Gulch (2026-10-30), then one group ski day plus solo days (2026-11-21). The research notes below stay as a reference for questions asked from Frisco.
 
 ## Next
 
 1. **Flights are booked** for Dec 25–30 *(Colin, 2026-11-08)*. Nothing to change *(Colin, 2026-11-21)*.
-2. **The skiing shape** *(Colin, 2026-11-21)*: the family joins for **one** cross-country day only: everyone rents, everyone takes a lesson, then one trail, "the best one". **Every ski day after that is Colin solo.** Which day is the group day, and which trail, isn't decided.
-3. **Who skis:** Finn skis, and maybe one other family member has experience *(Colin, 2026-11-08)*. The rest are beginners.
-4. Book the Frisco Nordic private lessons for the group day (call 970-668-2570 to book more than one person); holiday week, so book ahead.
-5. ⚠️ The family page "Frisco, Dec 21–30" (`share/proposals/colorado-winter-2027.html`, a draft, never sent) still pitches the early days and a multi-day family Nordic plan. Out of date as of 2026-11-21.
+2. **Nothing to plan or book ahead** *(Colin, 2026-12-19)*. No ski days (was: one group cross-country day with lessons, then Colin solo, 2026-11-21). He'll ask questions from Frisco; answer from the research notes below.
+3. The family page "Frisco, Dec 21–30" (`share/proposals/colorado-winter-2027.html`) was never sent and is parked (2026-12-16).
 
 ## Research notes
 

@@ -15,6 +15,28 @@
 - **The dropout rule:** whoever bails after booking pays their share of whatever doesn't refund.
 - **Colin, for the car:** a *credit* card in his own name for Europcar's deposit hold, and his licence. That Irish desks often refuse debit cards for the hold is Claude's recall, not checked.
 
+## Show everyone the trip first (~10 min)
+
+Open these before anyone pays, in this order:
+1. **The friends' page**, Ireland, May 9–22: https://claude.ai/artifact/WtBnyLPVdcefReEKcGuFxu. The plan day by day, the costs each, and what each person needs to do. ⚠️ It's private to Colin: share it from the page's Share menu first, or show it on his screen.
+2. **The slideshow**: https://claude.ai/artifact/8GobA4o1TCzks3TUWws3wn. A cover per day and a picture per stop, good for a shared screen. Private too.
+3. **The map**, Colin's Google My Map: https://www.google.com/maps/d/viewer?mid=1OEss3hq9FmWO11ZhM7HtJ4KaRPwgyJA. Its last import may be behind the plan.
+4. **The site**, for anything deeper: https://friendofmankind.github.io/Colin-Travel-Planner/ (public).
+
+## Where to book *(links from the booking rows and `research-log.md`; where no page was recorded, it says what to search)*
+
+| # | What | Go to |
+|---|---|---|
+| 1 | Skellig landing, Sat May 15 | https://www.skelligmichaelcruises.com/booking-skellig-michael-tours/ or https://skelligislands.com/ |
+| 2 | Car, Kerry Airport → Dublin Airport | https://www.europcar.ie (Colin's quote was Europcar) |
+| 3 | Killarney ×2 | Booking.com: "The Black Sheep Hostel Killarney" |
+| 4 | Doolin ×3 | Booking.com: "Doolin Court" (the two-bedroom townhouse) |
+| 5 | Galway ×2 | Hostelworld: "Kinlay Eyre Square" |
+| 6 | Dublin Airport ×1 | https://www.maldronhotels.com (Maldron Hotel Dublin Airport, the flexible rate) |
+| later | FlightLink coach, May 10 | https://www.flightlink.ie |
+| later | Lahinch tee time | https://www.lahinchgolf.com |
+| later | Inis Mór ferry | https://www.doolinferry.com |
+
 ## What's done
 
 - Flights, CLE ⇄ DUB for 3: **booked by the parents** *(Colin, 2026-11-17)*. The receipt isn't in Drive yet, so the exact flights and price aren't confirmed: ask for it first (it fixes the times everything else hangs on).
