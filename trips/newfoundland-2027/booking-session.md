@@ -15,6 +15,29 @@
 - **The dropout rule:** whoever bails after booking pays their share of whatever doesn't refund.
 - Everyone on the same flights (about one Toronto → Gander nonstop a day), who sleeps where in the two-bedroom units, and the add-ons decided **at this sitting**, not by Jan 31: a yes changes the Argentia cabin and Gros Morne's sites.
 
+## Show everyone the trip first (~10 min)
+
+Open these before anyone pays, in this order:
+1. **The friends' page**, Newfoundland, June 10–19: https://claude.ai/artifact/1EESijkmfXhJjvQcXJKXhc. The week day by day, flights to book, costs each (hotels ~$430 each since 2026-12-16), the come-early and ride-home add-ons. ⚠️ It's private to Colin: share it from the page's Share menu first, or show it on his screen.
+2. **The map**, Colin's Google My Map: https://www.google.com/maps/d/viewer?mid=1vTXdAYpegjzytLlLT4KvreO_DMyV1WU. Its last import may be behind the plan.
+3. **The site**, for anything deeper: https://friendofmankind.github.io/Colin-Travel-Planner/ (public).
+
+## Where to book *(links from the booking rows and `research-log.md`; where no page was recorded, it says what to search)*
+
+| # | What | Go to |
+|---|---|---|
+| 1 | Friends' flights: CLE → YYZ Jun 9 evening, YYZ → YQX Jun 10 morning, YYT → CLE Jun 19 | Google Flights or the airline; everyone on the same Toronto → Gander flight |
+| 2 | Trinity Suites, Jun 12–14 | https://www.booking.com/hotel/ca/trinity-suites.html |
+| 3 | Escape by the Sea, Fogo, Jun 10 | https://escapebythesea.ca (direct; ask the cancellation policy) |
+| 4 | North 99 Motel, Jun 11 | https://www.booking.com/hotel/ca/north-99-motel.html |
+| 5 | Monastery Hotel, Jun 15–18 | https://www.booking.com/hotel/ca/monastery-spa-amp-suites.html |
+| Colin | Both Marine Atlantic crossings | https://www.marineatlantic.ca |
+| Colin | Blackwoods, Acadia, May 27 | recreation.gov, search "Blackwoods Campground" |
+| Colin | Days Inn Albany, May 26 | https://www.booking.com/hotel/us/days-inn-suny-albany.html |
+| Colin | Hotel Port Aux Basques, May 30 | https://www.booking.com/hotel/ca/port-aux-basques.html |
+| Colin, call | Argentia Sunset RV Park (tents?) | 709-227-6363 or argentiarvpark@gmail.com |
+| later | Mistaken Point tour, Jun 20 | https://mistakenpoint.ca/book |
+
 ## Not recorded, ask first
 
 - The three friends' names, and whether anyone has already booked a flight.
