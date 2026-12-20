@@ -333,3 +333,7 @@ Found by the gardener's test run, confirmed by its verifier; no decisions change
 - **Status** *(Colin, 2026-12-16)*: still only the flights are booked; nothing else. A booking session with Finn and Stick is coming, so `booking-session.md` holds its run sheet (order, what to bring, what to decide at the table).
 - **Skellig:** Skellig Michael Cruises refunds a landing only if cancelled more than 14 days out (booking fee never), and departures can shift 7:30–13:00; skelligislands.com, "not on sale yet" in November, now sells 2027 landings. The booking row and checklist say so; details in `research-log.md`. Nothing decided.
 - **The friends' page** (`share/proposals/ireland-only-may-2027.html`) caught up with November: flights booked, three of us (Jake's lines gone), the May 14 ask is a Dingle drop, not the airport, the Skellig range €140–170, and the refund rule.
+
+## 2026-12-20 · Flights: the plan caught up with the booking
+
+- The checklist, `page.gettingThere` and `page.footerNote` still said the flights weren't booked, a month after the parents booked them *(2026-11-17 entry)*. Found by the Ireland booking session's prep. Was: "(not booked)", "Nothing booked", an unticked checklist line. The receipt still isn't in Drive.
