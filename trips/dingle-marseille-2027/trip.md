@@ -75,8 +75,8 @@ page:
   emoji: 🏰
   theme: ocean
   vehicle: "**Coaches to Dingle, then one rental car, Colin driving.** Kerry Airport → Dublin Airport, May 14–21, one way, automatic. **Picked, not booked: $785.79 for 8 days, including a $376.85 under-25 surcharge** (Colin, 2026-11-11; booking row). Its cover, deposit and fuel policy aren't seen yet (Open questions)."
-  gettingThere: "Round trip: **EI 86** CLE 20:40 → DUB 08:45 on May 9–10, home Sat May 22 on **EI 87** DUB 16:05 → CLE 19:10 nonstop; one round-trip ticket (not booked). No other flights. The parents are paying the flights."
-  footerNote: "Draft as of Nov 10, 2026. **Nothing booked.** Ireland only since Nov 10: Skye is saved in `wishlist/skye-highlands.md`, Marseille in `wishlist/marseille-may-2027.md`. Every drive time is unrouted. [← All trips](../../index.html)"
+  gettingThere: "Round trip: **EI 86** CLE 20:40 → DUB 08:45 on May 9–10, home Sat May 22 on **EI 87** DUB 16:05 → CLE 19:10 nonstop; one round-trip ticket, **booked by the parents** *(Colin, 2026-11-17)*; the exact flights and times are as picked on 2026-11-04, not yet seen on a receipt. No other flights."
+  footerNote: "Draft as of Dec 20, 2026. **Only the flights are booked.** Ireland only since Nov 10: Skye is saved in `wishlist/skye-highlands.md`, Marseille in `wishlist/marseille-may-2027.md`. Every drive time is unrouted. [← All trips](../../index.html)"
   stats:
     - num: 14 days
       lbl: Length
@@ -556,7 +556,7 @@ slack: The morning.
 - [x] Parents pay the flights *(Colin, 2026-11-02)*
 - [x] Ireland only, no Scotland *(2026-11-10, Finn and Stick agreed)*
 - [x] Automatic *(Colin, 2026-11-02)*
-- [ ] **CLE ⇄ DUB round trip** booked for 3: EI 86 May 9, EI 87 Sat May 22 ($2,260 seen 2026-11-04, both legs nonstop)
+- [x] **CLE ⇄ DUB round trip** booked for 3, by the parents *(Colin, 2026-11-17)*: EI 86 May 9, EI 87 Sat May 22 as picked on 2026-11-04; receipt not in Drive yet
 - [ ] Family: the Dingle pickup on May 10 (~19:30) and the Dingle drop on May 14 (~06:55)
 - [ ] May 10: FlightLink 11:00 → Farranfore, then Farranfore → Tralee (family lift?) for the 16:15 bus 275. Last 275 leaves Tralee 22:00
 - [ ] **Skellig Michael landing**, Sat May 15: two operators sell 2027 landings, Skellig Michael Cruises (12 seats a day; refund only if cancelled 14+ days out) and skelligislands.com (refund 7+ days out, minus €15.50 each) *(2026-12-16, `research-log.md`)*

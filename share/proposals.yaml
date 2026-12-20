@@ -62,6 +62,7 @@
   for: Finn (brother), Stick (cousin), Jake (maybe), and the parents
   status: in  # Finn and Stick picked this version (2026-11-10); Jake not coming for now (2026-11-17)
   asOf: 2026-12-16  # flights booked, Jake's lines out, the May 14 Dingle drop, Skellig €140–170 and its refund rule
+  checked: 2026-12-20  # the 2026-12-20 change only caught trip.md up with the booked flights; the page already says so
 
 - id: athens-may-2027
   title: Athens, May 13–20
