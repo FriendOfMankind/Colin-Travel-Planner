@@ -2,6 +2,8 @@
 
 *Run sheet for one sitting with Colin and the three friends (June 10–19), plus Colin's own solo bookings, which can ride along in the same sitting. Written 2026-12-16 (Claude, Colin asked). Prices, terms and links live in the `booking:` rows of `trip.md`, not here: read them there at the table.*
 
+**At the table, on a phone:** the walkthrough page https://claude.ai/artifact/HS26qW6dpPoM4uDhBKAx7M (source `share/booking/newfoundland-2027.html`) runs this sheet one card at a time: why each stay, the booking button, a shared Booked tick *(made 2026-12-20, Colin asked)*. Its prices are copies of the `booking:` rows; when a row changes, change the page too.
+
 **To start, paste:** `Booking session: Newfoundland. Read trips/newfoundland-2027/booking-session.md and run it with me.`
 
 ## Before anyone pays *(Colin, 2026-12-16)*
