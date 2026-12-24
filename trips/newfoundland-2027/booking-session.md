@@ -42,7 +42,7 @@ Open these before anyone pays, in this order:
 
 ## Not recorded, ask first
 
-- The three friends' names, and whether anyone has already booked a flight.
+- Whether anyone has already booked a flight. (The three are Finn, Colin's brother, Ryan and Ben, stated 2026-12-24.)
 - Passport expiry for all four (Colin's isn't recorded either). Canada needs one.
 - Whether anyone wants an add-on: **come early** (Deer Lake Jun 5, Gros Morne camping) or **ride home** (Jun 19–24). Their page says tell Colin by Jan 31. A yes changes the Argentia cabin, Gros Morne's tent count (per-site limit not checked) and the Days 28–29 beds.
 
@@ -54,7 +54,7 @@ Open these before anyone pays, in this order:
    2. **Escape by the Sea, Fogo, Jun 10.** Booked direct, not on Booking.com; its cancellation policy was never seen, so ask before paying. The Fogo ferry can't be reserved.
    3. **North 99 Motel, Twillingate, Jun 11.** Confirm the room actually sleeps 4 adults before booking.
    4. **Monastery Hotel, St. John's, Jun 15–18.**
-3. **Boats** (Twillingate icebergs, Witless Bay): not today. The page says a few weeks ahead, once the iceberg season shows itself.
+3. **Boats and tours** (Twillingate icebergs, Witless Bay): not today. Colin books them himself once they're released and the four split the cost after *(Colin, 2026-12-24)*. This sitting is flights and hotels, so everyone's committed.
 4. **Money:** who fronts each booking and how the four settle up. The page now says ~$430 each for the hotels (fixed 2026-12-16; it said ~$500–750 at two to a room).
 
 ## Colin's solo bookings (same sitting or after)
