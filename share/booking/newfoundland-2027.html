@@ -1,0 +1,229 @@
+<!-- Newfoundland booking walkthrough. Source of https://claude.ai/artifact/HS26qW6dpPoM4uDhBKAx7M (db capability: collection "steps", one doc per step: done, who, at). Republish this file to that url; never as a new page. Words and quotes come from trips/newfoundland-2027/trip.md and booking-session.md; update them here when those change. -->
+<title>Newfoundland booking walkthrough</title>
+<meta name="claude:search" content="A step-by-step booking walkthrough for a Newfoundland road trip. Each step explains where the group sleeps and why, shows the dates, price and cancellation terms, then opens the booking page; a Booked tick and a Paid by field save as you go. Looks like a checkout wizard with a stop strip along the top. Also: booking checklist, trip run sheet, reservation tracker.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#eef4f6,#0b1a1f);--card:light-dark(#ffffff,#12262d);--ink:light-dark(#0f2228,#e6eff1);--soft:light-dark(#4b6168,#9db3b9);
+--sea:light-dark(#0e5a6a,#5cc2d4);--ice:light-dark(#d5ebf0,#173a44);--acc:light-dark(#e2571b,#ff8a4c);--ok:light-dark(#1d7a4a,#5fd093);--line:light-dark(#d3e1e5,#22414a);--warn:light-dark(#fff1d6,#3a2c12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:860px;margin:0 auto}
+header{background:var(--sea);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:20px}
+:root header{color:light-dark(#fff,#0b1a1f)}
+h1{font:700 clamp(32px,6vw,48px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 6px}
+header p{margin:0;opacity:.9}
+.prog{height:8px;border-radius:8px;background:rgba(255,255,255,.25);margin-top:16px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.ptxt{font-size:14px;margin-top:6px;opacity:.9}
+nav.ch{display:flex;gap:8px;overflow-x:auto;padding-block:14px}
+nav.ch button{flex:none;font:600 15px Barlow,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
+nav.ch button[aria-current=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.strip{display:flex;gap:6px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x proximity}
+.strip button{flex:none;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:112px;text-align:left;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:8px 10px;cursor:pointer;font:500 13px Barlow,sans-serif}
+.strip button b{font-size:14px}
+.strip button[aria-current=true]{border:2px solid var(--acc);padding:7px 9px}
+.strip button.done{background:var(--ice)}
+.strip button.done b::before{content:"✓ ";color:var(--ok)}
+article{background:var(--card);border-radius:18px;padding:clamp(18px,4vw,32px);border:1px solid var(--line);margin-bottom:16px}
+.kicker{color:var(--acc);font-weight:700;font-size:14px;margin:0 0 4px}
+h2{font:700 clamp(28px,5vw,40px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 4px}
+.where{color:var(--soft);margin:0 0 16px}
+.why{font-size:17px;margin:0 0 18px}
+.why p{margin:0 0 10px}
+h3{font-size:15px;margin:18px 0 6px;color:var(--sea)}
+ul.facts{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px}
+ul.facts li{background:var(--ice);border-radius:10px;padding:8px 12px;font-size:15px}
+ul.facts li span{display:block;font-size:13px;color:var(--soft)}
+ul.list{margin:0;padding-left:20px}ul.list li{margin-bottom:6px}
+.warn{background:var(--warn);border-left:4px solid var(--acc);border-radius:8px;padding:10px 14px;margin:14px 0 0;font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:12px;font:700 16px Barlow,sans-serif;text-decoration:none;cursor:pointer;border:2px solid var(--sea);color:var(--sea);background:transparent}
+.btn.go{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.track{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.track label.chk{display:flex;align-items:center;gap:10px;font-weight:700;min-height:44px;cursor:pointer}
+.track input[type=checkbox]{width:24px;height:24px;accent-color:var(--ok)}
+.track input[type=text]{font:16px Barlow,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;flex:1 1 180px}
+.save{font-size:13px;color:var(--soft)}
+.pn{display:flex;justify-content:space-between;gap:10px;padding-bottom:40px}
+.pn .btn{flex:1 1 0}
+.say{font-style:italic;color:var(--soft);font-size:15px;margin:12px 0 0}
+.src{font-size:13px;color:var(--soft);margin-top:14px}
+code{font-size:14px;overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){.prog i{transition:none}}
+</style>
+
+<header class="band"><div class="wrap">
+<h1>Newfoundland: book it in order</h1>
+<p>Explain the stop, open the page, book it, tick it. One step at a time.</p>
+<div class="prog"><i id="bar"></i></div>
+<div class="ptxt" id="ptxt">0 of 0 booked</div>
+</div></header>
+
+<main class="band"><div class="wrap">
+<nav class="ch" id="chapters" aria-label="Parts"></nav>
+<div class="strip" id="strip" aria-label="Steps"></div>
+<article id="card" aria-live="polite"></article>
+<div class="pn"><button class="btn" id="prev">← Back</button><button class="btn go" id="next">Next →</button></div>
+<p class="src">Prices and terms are the quotes saved in the trip plan (mostly Booking.com, read 2026-11-16) and may have moved. The booking page is the truth at the table. Ticks save for everyone who opens this page.</p>
+</div></main>
+
+<script>
+{
+const bk=(slug,ci,co,a)=>`https://www.booking.com/hotel/${slug}.html?checkin=${ci}&checkout=${co}&group_adults=${a}&no_rooms=1&group_children=0`;
+const map=q=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+const gf=q=>`https://www.google.com/travel/flights?q=${encodeURIComponent(q)}`;
+
+const CH=[{id:"setup",n:"Before anyone pays"},{id:"friends",n:"The friends' week"},{id:"solo",n:"Colin's solo bookings"}];
+
+const S=[
+{id:"show",ch:"setup",short:"Show the trip",kicker:"Step 1 · ~10 min",title:"Show everyone the trip",where:"Before a single card comes out",
+why:["Walk the week day by day on the friends' page, then the map. Everything after this is just buying what they just saw."],
+links:[["Friends' page","https://claude.ai/artifact/1EESijkmfXhJjvQcXJKXhc"],["The map","https://www.google.com/maps/d/viewer?mid=1vTXdAYpegjzytLlLT4KvreO_DMyV1WU"],["Trip site","https://friendofmankind.github.io/Colin-Travel-Planner/"]],
+warn:"The friends' page is private to Colin. Share it from its Share menu, or show it on your screen. The map's last import may be behind the plan.",track:false},
+{id:"agree",ch:"setup",short:"Collect & agree",kicker:"Step 2",title:"Collect the details, agree the money",where:"Out loud, before booking",
+why:["Booking forms ask for these, so gather them first and nobody digs through their phone mid-checkout."],
+lists:[["From everyone",["Name exactly as on the passport","Date of birth","Passport expiry (Canada needs one; Colin's isn't recorded either)","Phone with country code, and email","The card they'll pay with"]],
+["Agree",["Who fronts each booking, one app to settle up (e.g. Splitwise), and a pay-back date","The dropout rule: whoever bails after booking pays their share of whatever doesn't refund","Who sleeps where in the two-bedroom units","Add-ons, decided now: come early (Deer Lake Jun 5, Gros Morne camping) or ride home (Jun 19–24)"]]],
+warn:"A yes to an add-on changes the Argentia ferry cabin, Gros Morne's tent count and the beds on Jun 22–23. Decide it here, not by Jan 31.",track:true,trackLabel:"Done"},
+
+{id:"flights",ch:"friends",short:"Flights",kicker:"Friends · step 1 · each person books their own",title:"Flights in and out",where:"Cleveland → Toronto → Gander, and St. John's → Cleveland",
+why:["Flights first, because booking your own flight is the commitment. The hotels below all cancel free, the flights mostly don't.",
+"Everyone takes the same Toronto → Gander flight: there's about one nonstop a day, and Colin picks you all up at Gander at once, driving in from Gros Morne that morning."],
+facts:[["Out","CLE → YYZ, evening Jun 9"],["Overnight","Toronto airport hotel Jun 9, your pick"],["In","YYZ → Gander (YQX), morning Jun 10"],["Home","St. John's (YYT) → CLE, Jun 19"]],
+links:[["Google Flights: CLE → Gander, Jun 9–10",gf("Flights from Cleveland to Gander on 2027-06-09")],["Google Flights: St. John's → CLE, Jun 19",gf("Flights from St. John's Newfoundland to Cleveland on 2027-06-19 one way")]],
+warn:"Send Colin the Gander landing time. The whole first day (airport → Fogo ferry line) hangs on it: past landings were ~2:45 PM, with ~25 min of margin.",track:true},
+
+{id:"fogo",ch:"friends",short:"Jun 10 · Fogo",kicker:"Friends · night 1 of 9 · Thu Jun 10",title:"Escape by the Sea, Fogo Island",where:"27 Burnt Point Road, Seldom · 2-bedroom cottage · 4 adults",
+why:["Day one: Colin picks you up at Gander, and we drive an hour to Farewell and wait in line for the ferry. You can't reserve it, so we get there early for the 6:00 PM boat.",
+"Fogo is an island off an island. We drop the bags in Seldom and climb Brimstone Head for a 9:12 PM sunset, on what the Flat Earth Society calls one of the four corners of the earth. Full kitchen, so breakfast is at the cottage before the morning boat back."],
+facts:[["Price","$289 a night, currency not stated (presumably CAD)"],["Each","~$72"],["Cancellation","Never seen: ask first"],["Book","Direct, not Booking.com"]],
+links:[["Open escapebythesea.ca","https://escapebythesea.ca"],["Where it is",map("27 Burnt Point Road, Seldom, Fogo Island, NL")]],
+warn:"Ask the cancellation policy before paying. If both evening boats fill up, Plan B is a night in Twillingate, and then this booking has to cancel.",track:true},
+
+{id:"north99",ch:"friends",short:"Jun 11 · Twillingate",kicker:"Friends · night 2 · Fri Jun 11",title:"North 99 Motel, Twillingate",where:"148 Main St, Twillingate · double room plus an extra bed",
+why:["Morning ferry off Fogo, an hour's drive, and we're in the most reliable iceberg water in Notre Dame Bay. Iceberg boat midday, fish cakes at D&T, then Long Point Lighthouse at a 9:15 sunset.",
+"It's one night and we're out all day, so it's the cheap motel."],
+facts:[["Price","C$149.44 with tax"],["Each","~C$37"],["Cancel free","Until Jun 9"],["Rated","7.8 (280)"]],
+links:[["Open on Booking.com (dates filled)",bk("ca/north-99-motel","2027-06-11","2027-06-12",4)],["Where it is",map("North 99 Motel, 148 Main St, Twillingate NL")]],
+warn:"Confirm the room really sleeps 4 adults before paying. If it doesn't, the fallback is Long Beach Lookout (whole home, $381.80).",track:true},
+
+{id:"trinity",ch:"friends",short:"Jun 12–14 · Trinity",kicker:"Friends · nights 3–5 · Sat Jun 12 → Tue Jun 15",title:"Trinity Suites, Trinity",where:"5 Ash's Lane, Trinity · two-bedroom apartment",
+why:["Three nights in one place, the middle of the week. Trinity is a 51-minute drive from the Elliston puffins (no boat, they're right at the cliff), and the Skerwink Trail sea stacks at sunset are 16 minutes away.",
+"Jun 12 is Bonavista: the Dungeon sea cave, fish and chips, puffins before sunset. Jun 13 is a ruin if anyone wants one, then the Skerwink. Jun 14 is a rest day, which is why it's an apartment and not a motel."],
+facts:[["Price","C$850.84 with tax, 3 nights"],["Each","~C$71 a night"],["Cancel free","Until Jun 9"],["Rated","8.6 (84)"]],
+links:[["Open on Booking.com (dates filled)",bk("ca/trinity-suites","2027-06-12","2027-06-15",4)],["Where it is",map("Trinity Suites, 5 Ash's Lane, Trinity NL")]],
+warn:"Only one unit was left in November. If it's gone, stop and pick a replacement together. No backup was recorded. Kitchen not verified.",track:true},
+
+{id:"monastery",ch:"friends",short:"Jun 15–18 · St. John's",kicker:"Friends · nights 6–9 · Tue Jun 15 → Sat Jun 19",title:"Monastery Hotel, St. John's",where:"63 Patrick St · 0.6 mi from downtown · two double beds",
+why:["The last four nights, in the city. Signal Hill at sunset, Cape Spear at sunrise (the easternmost point in North America) for whoever's up at 3:30, St. John's on foot under the full moon, and a Witless Bay day.",
+"Breakfast included, free parking, and walkable downtown. On Jun 19 Colin drives everyone to the airport."],
+facts:[["Price","~C$1,462.53 with tax, 4 nights"],["Each","~C$91 a night"],["Cancel free","Until Jun 14"],["Rated","8.2 (489)"]],
+links:[["Open on Booking.com (dates filled)",bk("ca/monastery-spa-amp-suites","2027-06-15","2027-06-19",4)],["Where it is",map("Monastery Hotel, 63 Patrick St, St. John's NL")]],
+say:"The 9 nights come to about C$616 (US$430) each. Boats (icebergs, Witless Bay) are booked a few weeks out, not today.",track:true},
+
+{id:"albany",ch:"solo",short:"May 26 · Albany",kicker:"Colin · night 1 · Wed May 26",title:"Days Inn Albany SUNY",where:"1230 Western Ave, Albany NY · 1 person",
+why:["Eight and a half hours of interstate out of Ohio, so Acadia is only one more day. Night 1 is the motel exception to the no-solo-motels rule."],
+facts:[["Price","~US$94 with tax"],["Cancel free","Before May 25"],["Prepay","None"]],
+links:[["Open on Booking.com (dates filled)",bk("us/days-inn-suny-albany","2027-05-26","2027-05-27",1)]],track:true},
+{id:"blackwoods",ch:"solo",short:"May 27 · Acadia",kicker:"Colin · night 2 · Thu May 27 · window open since Dec 1",title:"Blackwoods, Acadia",where:"Acadia NP, Maine · one tent site",
+why:["The only Acadia night: arrive at four, then the Ocean Path in the evening light on pink granite. It's the scarce one, so book it before the ferries."],
+facts:[["Price","$30"],["Opened","Dec 1, 10 AM ET"]],
+links:[["Search recreation.gov","https://www.recreation.gov/search?q=Blackwoods%20Campground"]],
+warn:"Sources disagree on whether it opens May 1 or May 6. Check that May 27 is actually offered. Nobody has checked what's left since Dec 1.",track:true},
+{id:"ferry1",ch:"solo",short:"May 30 · Ferry in",kicker:"Colin · Sun May 30",title:"Marine Atlantic: North Sydney → Port aux Basques",where:"7 hours across the Gulf, with the van",
+why:["The way onto the Rock. Plan is the midday sailing (11:45 or 12:15), with the 23:15 overnight boat as the fallback if the morning goes wrong."],
+facts:[["Check-in","2 h before sailing"],["Changes","Free outside 48 h"]],
+links:[["Open marineatlantic.ca","https://www.marineatlantic.ca"]],
+warn:"The schedule page doesn't say which time block covers May 30. Confirm the sailing time in the booking engine.",track:true},
+{id:"pab",ch:"solo",short:"May 30 · Port aux Basques",kicker:"Colin · night 5 · Sun May 30",title:"Hotel Port Aux Basques",where:"2 Grand Bay Rd · ~5 min from the ferry",
+why:["The first night off the ferry. Locals say to book it, and it's the other motel exception."],
+facts:[["Price","C$165 + tax"],["Cancel free","Until 2 PM NL time, May 30"],["Desk","24 h"]],
+links:[["Open on Booking.com (dates filled)",bk("ca/port-aux-basques","2027-05-30","2027-05-31",1)]],
+say:"If the midday sailing slips to the overnight one, cancel this by 2 PM.",track:true},
+{id:"ferry2",ch:"solo",short:"Jun 21 · Ferry out",kicker:"Colin · Mon Jun 21",title:"Marine Atlantic: Argentia → North Sydney",where:"5 PM Monday, ~16 h overnight",
+why:["The long way home, overnight. You can't go down to the van during the crossing, so it's a cabin or a seat."],
+facts:[["Fares (2026)","Adult C$60.40 + car C$121.81"],["Two-bed cabin (2026)","C$176.75"],["Check-in","By 3 PM"]],
+links:[["Open marineatlantic.ca","https://www.marineatlantic.ca"]],
+warn:"Size the cabin after the ride-home answer in step 2. Cabins book out months ahead.",track:true},
+{id:"calls",ch:"solo",short:"Two calls",kicker:"Colin · calls, not clicks",title:"St. Barbe and Argentia campgrounds",where:"May 31 and Jun 20",
+why:["St. Barbe RV Park (May 31) is across from the Labrador ferry: tent sites, showers. The fee and how to book are unknown, so ask both.",
+"Argentia Sunset RV Park (Jun 20) is 2.5 km from the ferry. Ask whether it takes tents. If not, the fallback is the Placentia Paradise Hipcamp."],
+lists:[["Argentia Sunset RV Park",["Phone: 709-227-6363","Email: argentiarvpark@gmail.com"]]],
+links:[["St. Barbe RV Park on the map",map("St. Barbe RV Park, St. Barbe NL")]],track:true},
+{id:"later",ch:"solo",short:"Not yet open",kicker:"For later",title:"What isn't open yet",where:"The briefing flags each one when it opens",
+why:["Nothing to buy here today. Just so nobody asks."],
+lists:[["Opens later",["Parks Canada: Fundy, Chéticamp, Gros Morne (late Jan or Feb)","ParksNL: Pistolet Bay, Pinware River, La Manche (mid-April)","Belle Isle ferry to Labrador (reportedly April)","Mistaken Point tour, Jun 20 (mistakenpoint.ca/book)"]],["After each booking",["Receipt goes to Drive (Travel receipts / newfoundland-2027), never in the repo","Tell Claude what was paid and the cancel terms, exactly as printed"]]],track:false}
+];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const state={};let db=null;let cur=0;
+const $=id=>document.getElementById(id);
+try{const h=location.hash.slice(1);const i=S.findIndex(s=>s.id===h);if(i>=0)cur=i}catch(e){}
+
+function progress(){
+  const t=S.filter(s=>s.track);const d=t.filter(s=>state[s.id]?.done).length;
+  $("bar").style.width=(t.length?d/t.length*100:0)+"%";
+  $("ptxt").textContent=`${d} of ${t.length} done`;
+}
+function renderNav(){
+  const ch=S[cur].ch;
+  $("chapters").innerHTML=CH.map(c=>`<button data-ch="${c.id}" aria-current="${c.id===ch}">${esc(c.n)}</button>`).join("");
+  $("strip").innerHTML=S.map((s,i)=>`<button data-i="${i}" aria-current="${i===cur}" class="${state[s.id]?.done?"done":""}"><b>${esc(s.short)}</b>${esc(CH.find(c=>c.id===s.ch).n)}</button>`).join("");
+  const a=$("strip").querySelector('[aria-current=true]');a&&a.scrollIntoView({block:"nearest",inline:"nearest"});
+}
+function renderCard(){
+  const s=S[cur],st=state[s.id]||{};
+  let h=`<p class="kicker">${esc(s.kicker)}</p><h2>${esc(s.title)}</h2><p class="where">${esc(s.where)}</p>`;
+  h+=`<div class="why">${s.why.map(p=>`<p>${esc(p)}</p>`).join("")}</div>`;
+  if(s.facts)h+=`<ul class="facts">${s.facts.map(f=>`<li><span>${esc(f[0])}</span>${esc(f[1])}</li>`).join("")}</ul>`;
+  if(s.lists)h+=s.lists.map(l=>`<h3>${esc(l[0])}</h3><ul class="list">${l[1].map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`).join("");
+  if(s.warn)h+=`<div class="warn">${esc(s.warn)}</div>`;
+  if(s.say)h+=`<p class="say">${esc(s.say)}</p>`;
+  if(s.links)h+=`<div class="acts">${s.links.map((l,i)=>`<a class="btn ${i===0?"go":""}" href="${esc(l[1])}" target="_blank" rel="noopener">${esc(l[0])}</a>`).join("")}</div>`;
+  if(s.track)h+=`<div class="track"><label class="chk"><input type="checkbox" id="done" ${st.done?"checked":""}> ${esc(s.trackLabel||"Booked")}</label>${s.trackLabel?"":`<input type="text" id="who" placeholder="Paid by / note" value="${esc(st.who||"")}">`}<span class="save" id="save">${db?"":"Ticks save once the page connects"}</span></div>`;
+  $("card").innerHTML=h;
+  $("prev").disabled=cur===0;$("prev").style.visibility=cur===0?"hidden":"visible";
+  $("next").textContent=cur===S.length-1?"Done":"Next →";
+}
+function go(i){cur=Math.max(0,Math.min(S.length-1,i));try{history.replaceState(null,"","#"+S[cur].id)}catch(e){}renderNav();renderCard();window.scrollTo({top:0,behavior:"smooth"})}
+function render(){progress();renderNav();renderCard()}
+
+async function save(id,patch){
+  state[id]={...(state[id]||{}),...patch};progress();renderNav();
+  const sv=$("save");
+  if(!db){if(sv)sv.textContent="Not saved: page not connected";return}
+  try{sv&&(sv.textContent="Saving…");await db.collection("steps").doc(id).set({done:!!state[id].done,who:state[id].who||"",at:new Date().toISOString()});sv&&(sv.textContent="Saved")}
+  catch(e){sv&&(sv.textContent="Couldn't save: "+(e?.code||"error"))}
+}
+
+$("chapters").addEventListener("click",e=>{const b=e.target.closest("button");if(b)go(S.findIndex(s=>s.ch===b.dataset.ch))});
+$("strip").addEventListener("click",e=>{const b=e.target.closest("button");if(b)go(+b.dataset.i)});
+$("prev").addEventListener("click",()=>go(cur-1));
+$("next").addEventListener("click",()=>go(cur+1));
+$("card").addEventListener("change",e=>{const id=S[cur].id;if(e.target.id==="done")save(id,{done:e.target.checked});if(e.target.id==="who")save(id,{who:e.target.value.trim()})});
+document.addEventListener("keydown",e=>{if(e.target.matches("input"))return;if(e.key==="ArrowRight")go(cur+1);if(e.key==="ArrowLeft")go(cur-1)});
+window.addEventListener("hashchange",()=>{const i=S.findIndex(s=>s.id===location.hash.slice(1));if(i>=0&&i!==cur)go(i)});
+
+render();
+
+(async()=>{
+  try{
+    db=await window.claude?.use?.("db");
+    if(!db){const sv=$("save");sv&&(sv.textContent="Ticks won't save in this view");return}
+    db.collection("steps").onSnapshot(snap=>{
+      for(const d of snap.docs){const v=d.data();const mine=state[d.id]||{};
+        const focused=document.activeElement&&document.activeElement.id==="who"&&S[cur].id===d.id;
+        state[d.id]={done:!!v.done,who:focused?mine.who:(v.who||"")}}
+      progress();renderNav();
+      const s=S[cur];if(s.track){const c=$("done");if(c)c.checked=!!state[s.id]?.done;const w=$("who");if(w&&document.activeElement!==w)w.value=state[s.id]?.who||"";const sv=$("save");if(sv&&sv.textContent.startsWith("Ticks"))sv.textContent=""}
+    },()=>{const sv=$("save");sv&&(sv.textContent="Couldn't load saved ticks")});
+  }catch(e){}
+})();
+}
+</script>

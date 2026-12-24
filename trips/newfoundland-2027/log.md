@@ -525,3 +525,8 @@ No decisions, just copies that hadn't caught up:
 - **Status** *(Colin, 2026-12-16)*: nothing booked yet. He'll book with the friends while they're home for the holidays; `booking-session.md` holds the run sheet.
 - **The friends' page** priced hotels at two to a room (~$500–750 each, the ⚠️ in the 2026-11-18 entry). It now carries the picked units for all four: ~C$616 (~US$430) each for 8 nights, total ~$1,900–2,250 (was ~$2,000–2,500).
 - **Blackwoods' window opened Dec 1** and isn't booked; what's left for May 27 isn't known (recreation.gov is out of reach here).
+
+## 2026-12-20 · Booking walkthrough page
+
+- **Made** *(Colin asked: "go thr the plan and buy things along the way in an organized order")*: https://claude.ai/artifact/HS26qW6dpPoM4uDhBKAx7M, source `share/booking/newfoundland-2027.html`. Thirteen cards: show the trip, collect and agree, flights, then the friends' four stays **in trip order** (Fogo, Twillingate, Trinity, St. John's), then Colin's solo bookings. Nothing booked.
+- **Order differs from the run sheet on purpose:** the sheet books Trinity first (scarce); the page tells the week in order so it explains itself. Trinity's card says to stop if it's gone.
