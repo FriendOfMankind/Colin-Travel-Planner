@@ -530,3 +530,8 @@ No decisions, just copies that hadn't caught up:
 
 - **Made** *(Colin asked: "go thr the plan and buy things along the way in an organized order")*: https://claude.ai/artifact/HS26qW6dpPoM4uDhBKAx7M, source `share/booking/newfoundland-2027.html`. Thirteen cards: show the trip, collect and agree, flights, then the friends' four stays **in trip order** (Fogo, Twillingate, Trinity, St. John's), then Colin's solo bookings. Nothing booked.
 - **Order differs from the run sheet on purpose:** the sheet books Trinity first (scarce); the page tells the week in order so it explains itself. Trinity's card says to stop if it's gone.
+
+## 2026-12-24 · The friends named; tours are Colin's
+
+- **The three friends are Finn (Colin's brother), Ryan and Ben** *(Colin, 2026-12-24)*. Was: "3 friends", unnamed.
+- **Tours and boats:** Colin books them once they're released; the four split the cost later *(Colin, 2026-12-24)*. The booking sitting is flights and hotels only: "I want people to get their hotels and flights now, more so they commit." Each friend books his own flights at the table; hotels cancel free, so they don't commit anyone on their own.
